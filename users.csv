@@ -1,0 +1,7 @@
+userID,username,email,password,role,balance
+U001,Harini,harini@gmail.com,1234,Student,500
+U002,Admin,admin@gmail.com,admin123,Admin,0
+U003,Ravi,ravi@gmail.com,1111,Cashier,0
+U004,devi,devi123@gmail.com,fdw23,admin,0
+U005,radhi,radhi@342gmail.com,35j2b4,student,200
+U006,deepi,deepi@123gmail.com,sdj123,cashier,0
